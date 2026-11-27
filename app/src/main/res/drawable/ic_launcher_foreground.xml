@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Original mark: film frame with a play triangle and an "M" notch -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M30,34h48a4,4 0,0 1,4 4v32a4,4 0,0 1,-4 4H30a4,4 0,0 1,-4 -4V38a4,4 0,0 1,4 -4z"/>
+    <path android:fillColor="#FFFF6B3D" android:pathData="M48,44L64,54L48,64Z"/>
+    <path android:fillColor="#FF0E0F13" android:pathData="M30,38h4v4h-4zM30,48h4v4h-4zM30,58h4v4h-4zM30,66h4v4h-4zM74,38h4v4h-4zM74,48h4v4h-4zM74,58h4v4h-4zM74,66h4v4h-4z"/>
+</vector>

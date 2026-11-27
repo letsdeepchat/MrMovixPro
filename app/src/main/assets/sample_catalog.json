@@ -1,0 +1,223 @@
+{
+  "name": "Open Movies (sample)",
+  "items": [
+    {
+      "id": "big-buck-bunny",
+      "title": "Big Buck Bunny",
+      "overview": "A giant, gentle rabbit takes on three bullying rodents in this Blender Foundation open movie.",
+      "posterUrl": "https://archive.org/services/img/BigBuckBunny_124",
+      "backdropUrl": "https://archive.org/services/img/BigBuckBunny_124",
+      "year": 2008,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "rating": "G",
+      "durationMinutes": 10,
+      "type": "movie",
+      "cast": [
+        "Blender Foundation"
+      ],
+      "score": 7.2,
+      "license": "CC BY 3.0, Blender Foundation (peach.blender.org)",
+      "streams": [
+        {
+          "url": "https://storage.googleapis.com/exoplayer-test-media-1/60fps/bbb-clear-1080/manifest.mpd",
+          "label": "Adaptive (DASH, up to 1080p)"
+        },
+        {
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "label": "Adaptive (HLS)"
+        },
+        {
+          "url": "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4",
+          "label": "MP4 180p file"
+        }
+      ]
+    },
+    {
+      "id": "elephants-dream",
+      "title": "Elephants Dream",
+      "overview": "Two characters explore a strange, ever-shifting machine world. The first Blender open movie.",
+      "posterUrl": "https://archive.org/services/img/ElephantsDream",
+      "backdropUrl": "https://archive.org/services/img/ElephantsDream",
+      "year": 2006,
+      "genres": [
+        "Animation",
+        "Sci-Fi"
+      ],
+      "rating": "PG",
+      "durationMinutes": 11,
+      "type": "movie",
+      "score": 6.5,
+      "license": "CC BY 2.5, Orange Open Movie Project / Blender Foundation",
+      "streams": [
+        {
+          "url": "https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4",
+          "label": "MP4 file"
+        }
+      ]
+    },
+    {
+      "id": "sintel",
+      "title": "Sintel",
+      "overview": "A lonely young woman searches for the baby dragon she once rescued. Contains fantasy violence.",
+      "posterUrl": "https://archive.org/services/img/Sintel",
+      "backdropUrl": "https://archive.org/services/img/Sintel",
+      "year": 2010,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "rating": "PG-13",
+      "durationMinutes": 15,
+      "type": "movie",
+      "score": 7.4,
+      "license": "CC BY 3.0, Blender Foundation (durian.blender.org)",
+      "streams": [
+        {
+          "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+          "label": "Adaptive (HLS)"
+        }
+      ]
+    },
+    {
+      "id": "tears-of-steel",
+      "title": "Tears of Steel",
+      "overview": "Warriors and scientists in future Amsterdam try to save the world from robots. Sci-fi action.",
+      "posterUrl": "https://archive.org/services/img/tears-of-steel",
+      "backdropUrl": "https://archive.org/services/img/tears-of-steel",
+      "year": 2012,
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "rating": "PG-13",
+      "durationMinutes": 12,
+      "type": "movie",
+      "score": 6.0,
+      "license": "CC BY 3.0, Blender Foundation (mango.blender.org)",
+      "streams": [
+        {
+          "url": "https://storage.googleapis.com/wvmedia/clear/h264/tears/tears.mpd",
+          "label": "Adaptive (DASH, HD)"
+        },
+        {
+          "url": "https://storage.googleapis.com/wvmedia/clear/h264/tears/tears_uhd.mpd",
+          "label": "Adaptive (DASH, 4K)"
+        },
+        {
+          "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "label": "Adaptive (HLS)"
+        }
+      ]
+    },
+    {
+      "id": "night-of-the-living-dead",
+      "title": "Night of the Living Dead",
+      "overview": "Strangers barricade themselves in a farmhouse as the dead rise. Public-domain horror classic with strong violence. Tagged 18 here to demonstrate the Adult filter (its original UK certificate was X).",
+      "posterUrl": "https://archive.org/services/img/night_of_the_living_dead",
+      "backdropUrl": "https://archive.org/services/img/night_of_the_living_dead",
+      "year": 1968,
+      "genres": [
+        "Horror",
+        "Classic"
+      ],
+      "rating": "18",
+      "durationMinutes": 96,
+      "type": "movie",
+      "cast": [
+        "Duane Jones",
+        "Judith O'Dea"
+      ],
+      "license": "Public domain (Internet Archive)",
+      "streams": [
+        {
+          "url": "https://archive.org/download/night_of_the_living_dead/night_of_the_living_dead_512kb.mp4",
+          "label": "MP4 file"
+        }
+      ]
+    },
+    {
+      "id": "plan-9",
+      "title": "Plan 9 from Outer Space",
+      "overview": "Aliens resurrect the dead to stop humanity building a doomsday weapon. A cult public-domain B-movie.",
+      "posterUrl": "https://archive.org/services/img/Plan_9_from_Outer_Space_1959",
+      "year": 1959,
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Classic"
+      ],
+      "rating": "PG",
+      "durationMinutes": 79,
+      "type": "movie",
+      "cast": [
+        "Bela Lugosi",
+        "Vampira"
+      ],
+      "license": "Public domain (Internet Archive)",
+      "streams": [
+        {
+          "url": "https://archive.org/download/Plan_9_from_Outer_Space_1959/Plan_9_from_Outer_Space_1959_512kb.mp4",
+          "label": "MP4 file"
+        }
+      ]
+    },
+    {
+      "id": "short-android-10s",
+      "title": "Android Screens (10 s)",
+      "overview": "Short sample clip from the Media3 test media set.",
+      "genres": [
+        "Clips"
+      ],
+      "rating": "G",
+      "durationMinutes": 1,
+      "type": "short",
+      "license": "Media3 test media (Apache 2.0 project samples)",
+      "streams": [
+        {
+          "url": "https://storage.googleapis.com/exoplayer-test-media-1/mp4/android-screens-10s.mp4",
+          "label": "MP4 file"
+        }
+      ]
+    },
+    {
+      "id": "short-android-25s",
+      "title": "Android Screens (25 s)",
+      "overview": "Short sample clip from the Media3 test media set.",
+      "genres": [
+        "Clips"
+      ],
+      "rating": "G",
+      "durationMinutes": 1,
+      "type": "short",
+      "license": "Media3 test media (Apache 2.0 project samples)",
+      "streams": [
+        {
+          "url": "https://storage.googleapis.com/exoplayer-test-media-1/mp4/android-screens-25s.mp4",
+          "label": "MP4 file"
+        }
+      ]
+    },
+    {
+      "id": "short-bipbop",
+      "title": "Bip-Bop test pattern (unrated)",
+      "overview": "HLS test stream with no rating. Hidden in Kids mode to show how unrated content is handled.",
+      "genres": [
+        "Clips"
+      ],
+      "durationMinutes": 1,
+      "type": "short",
+      "license": "Apple HLS example stream",
+      "streams": [
+        {
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8",
+          "label": "Adaptive (HLS)"
+        }
+      ]
+    }
+  ]
+}
