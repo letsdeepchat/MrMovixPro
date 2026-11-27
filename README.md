@@ -138,8 +138,13 @@ Requirements: Android Studio (Ladybug or newer) or JDK 17 + Android SDK 35.
 ./gradlew assembleDebug       # app/build/outputs/apk/debug/app-debug.apk
 ```
 
-`.github/workflows/android.yml` builds the debug APK on every push to `main` and uploads it as a workflow artifact;
-pushing a `v*` tag also attaches the APK to a GitHub release.
+`.github/workflows/android.yml` runs the unit tests and builds the debug APK on every push to `main`. The newest APK
+is always at **Releases › Latest debug build**
+(`https://github.com/letsdeepchat/MrMovixPro/releases/download/latest/MrMovixPro-debug.apk`), and pushing a `v*` tag
+also attaches the APK to a versioned release.
+
+Installing: open that link on the phone, allow "Install unknown apps" for your browser when Android asks, and install.
+It's a debug build signed with a debug key, so uninstall it before installing a future release-signed build.
 
 ## Project layout
 
